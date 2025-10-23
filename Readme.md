@@ -1,5 +1,5 @@
  Telegram Bot with PostgreSQL 
-This project includes a German language test at level A1 bot, Telegram.
+This project includes a German language test at level A1 and A2 bot, Telegram.
 
 Install and run
 1) Create a database
@@ -9,6 +9,7 @@ BOT_tocken , DATABASE_URL
 4) Run the file bot.py
 5) If you want the admin to display the question adding section in the bot, you must enter your user ID in the admins section, which is a list, in the file below:
 bot.py
+
 
 
 
